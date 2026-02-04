@@ -1,0 +1,59 @@
+# Unity (global)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Unity auto-generated solution/project files
+*.csproj
+*.sln
+*.unityproj
+*.tmp
+
+# Unity editor installs / shortcuts in this workspace
+/2022.3.47f1/
+/2022.3.57f1/
+/Unity 6000.0.37f1.lnk
+
+# Large captured media / recon outputs (keep READMEs)
+Joywalk_Tut/Assets/Resources/VideoClips/*.mp4
+Joywalk_Tut/Assets/Videos/*.mp4
+!Joywalk_Tut/Assets/Resources/VideoClips/README.md
+
+# 360 camera originals / recon datasets
+2s01_3d_all/asm 360/DCIM/
+2s01_3d_all/**/*.insv
+2s01_3d_all/**/*.lrv
+2s01_3d_all/**/*.mp4
+2s01_3d_all/**/*.ply
+2s01_3d_all/**/*.zip
+!2s01_3d_all/README.md
+
+# UnityGaussianSplatting sample projects may include large baked assets
+UnityGaussianSplatting-1.0.0/**/Library/
+UnityGaussianSplatting-1.0.0/**/Temp/
+UnityGaussianSplatting-1.0.0/**/Logs/
+UnityGaussianSplatting-1.0.0/**/Obj/
+UnityGaussianSplatting-1.0.0/**/UserSettings/
+UnityGaussianSplatting-1.0.0/**/projects/
+UnityGaussianSplatting-1.0.0/**/Assets/**/GaussianAssets/*.bytes
